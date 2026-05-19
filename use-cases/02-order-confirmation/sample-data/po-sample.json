@@ -1,0 +1,39 @@
+{
+  "po_number": "4500000123",
+  "supplier_id": "100045",
+  "supplier_name": "ACME B.V.",
+  "plant": "DE10",
+  "currency": "EUR",
+  "incoterms": "DAP",
+  "payment_terms_days": 60,
+  "delivery_date": "2026-04-12",
+  "lines": [
+    {
+      "line_id": "PO-4500000123-10",
+      "sku": "WRAP-PE-12K",
+      "description": "Polyethylene wrap, 12K rolls",
+      "uom": "EA",
+      "quantity": 12000,
+      "unit_price": 3.20,
+      "currency": "EUR"
+    },
+    {
+      "line_id": "PO-4500000123-20",
+      "sku": "TRAY-CB-MIX",
+      "description": "Cardboard inner trays, mixed sizes",
+      "uom": "EA",
+      "quantity": 220000,
+      "unit_price": 0.16,
+      "currency": "EUR"
+    },
+    {
+      "line_id": "PO-4500000123-30",
+      "sku": "LABEL-MULTI-EU",
+      "description": "Multi-language EU labels, sleeve A",
+      "uom": "EA",
+      "quantity": 50000,
+      "unit_price": 0.04,
+      "currency": "EUR"
+    }
+  ]
+}

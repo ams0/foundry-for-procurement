@@ -1,0 +1,28 @@
+{
+  "invoice_number": "INV-2026-04-19-ACME-091",
+  "supplier_id": "100045",
+  "po_reference": "4500000123",
+  "currency": "EUR",
+  "incoterms": "DAP",
+  "payment_terms_days": 45,
+  "lines": [
+    {
+      "line_id": "INV-091-1",
+      "po_line_ref": "PO-4500000123-10",
+      "sku": "WRAP-PE-12K",
+      "quantity": 12000,
+      "unit_price": 3.85,
+      "total": 46200.00
+    },
+    {
+      "line_id": "INV-091-2",
+      "po_line_ref": "PO-4500000123-20",
+      "sku": "TRAY-CB-MIX",
+      "quantity": 220000,
+      "unit_price": 0.18,
+      "total": 39600.00
+    }
+  ],
+  "non_standard_terms_flag": true,
+  "non_standard_terms_note": "payment terms 45 days vs contract Net 60 — NON_STANDARD_TERMS finding expected"
+}
